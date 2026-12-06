@@ -2,7 +2,6 @@
 
 Day 1 of my **5 Days, 5 Dashboards** series. A dashboard that shows where an online store's sales come from, what sells, how customers pay and which months make money.
 
-![E-Commerce dashboard](dashboard.png)
 
 ## Business questions
 - Which states and customers bring the most sales?
